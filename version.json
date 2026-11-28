@@ -1,9 +1,9 @@
 {
-  "version": "1.0.39",
-  "url": "https://raw.githubusercontent.com/05ice05-ops/football-tracker-ota/main/bundle-1.0.39.zip",
-  "bundleUrl": "https://raw.githubusercontent.com/05ice05-ops/football-tracker-ota/main/bundle-1.0.39.zip",
-  "apkUrl": "https://github.com/05ice05-ops/football-tracker-ota/releases/download/v1.0.39/Football_Tracker_v1.0.39.apk",
-  "releaseNotes": "Уведомление о выходе новой версии с журналом изменений, выбором OTA/APK и кнопкой «Напомнить позже».",
-  "checksum": "99b149074964c8396098f163e63ef1c0378914a00f92cee2ecfbde232bb088d0",
-  "releasedAt": "2026-11-28T21:18:16.177Z"
+  "version": "1.0.40",
+  "url": "https://raw.githubusercontent.com/05ice05-ops/football-tracker-ota/main/bundle-1.0.40.zip",
+  "bundleUrl": "https://raw.githubusercontent.com/05ice05-ops/football-tracker-ota/main/bundle-1.0.40.zip",
+  "apkUrl": "https://github.com/05ice05-ops/football-tracker-ota/releases/download/v1.0.40/Football_Tracker_v1.0.40.apk",
+  "releaseNotes": "Ручная проверка обновлений в настройках со статусом актуальной версии и временем проверки; возвращено градиентное оформление статистики в большом оверлее.",
+  "checksum": "80f0c6504232b9be84a6a67c957d786dc02116d7626ffdb49d28ade2e7aef2f6",
+  "releasedAt": "2026-11-28T21:23:19.531Z"
 }
