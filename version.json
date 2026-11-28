@@ -1,7 +1,9 @@
 {
-  "version": "1.0.38",
-  "url": "https://raw.githubusercontent.com/05ice05-ops/football-tracker-ota/main/bundle-1.0.38.zip",
-  "bundleUrl": "https://raw.githubusercontent.com/05ice05-ops/football-tracker-ota/main/bundle-1.0.38.zip",
-  "checksum": "63ee78f8aa4506a08d88de7db1db2a5851969a61a44b1cd8d5c88a33e7973eba",
-  "releasedAt": "2026-11-28T21:11:36.378Z"
+  "version": "1.0.39",
+  "url": "https://raw.githubusercontent.com/05ice05-ops/football-tracker-ota/main/bundle-1.0.39.zip",
+  "bundleUrl": "https://raw.githubusercontent.com/05ice05-ops/football-tracker-ota/main/bundle-1.0.39.zip",
+  "apkUrl": "https://github.com/05ice05-ops/football-tracker-ota/releases/download/v1.0.39/Football_Tracker_v1.0.39.apk",
+  "releaseNotes": "Уведомление о выходе новой версии с журналом изменений, выбором OTA/APK и кнопкой «Напомнить позже».",
+  "checksum": "99b149074964c8396098f163e63ef1c0378914a00f92cee2ecfbde232bb088d0",
+  "releasedAt": "2026-11-28T21:18:16.177Z"
 }
